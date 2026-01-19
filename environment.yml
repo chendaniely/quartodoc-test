@@ -1,4 +1,4 @@
-name: pytest1
+name: 524-week3
 channels:
   - conda-forge
 dependencies:

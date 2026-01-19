@@ -1,7 +1,7 @@
 #from pytest1.countchar import count_char
 
-from pytest1.countchar.count_char import count_char
-count_char('hello')
+#from pytest1.countchar.count_char import count_char
+#count_char('hello')
 
 import pytest1
 
